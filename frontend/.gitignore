@@ -1,0 +1,92 @@
+# ==========================================
+# DEPENDENCIAS
+# ==========================================
+node_modules/
+.pnp/
+.pnp.js
+
+# ==========================================
+# NEXT.JS
+# ==========================================
+frontend/.next/
+frontend/out/
+frontend/.next/
+frontend/.turbo/
+
+# ==========================================
+# VARIABLES DE ENTORNO
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+backend/.env
+backend/node_modules
+backend/.env.local
+backend/.env.development.local
+backend/.env.test.local
+backend/.env.production.local
+
+# ==========================================
+# LOGS
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# CACHE
+# ==========================================
+.cache/
+.parcel-cache/
+.eslintcache
+*.tsbuildinfo
+
+# ==========================================
+# UPLOADS / ARCHIVOS GENERADOS
+# ==========================================
+backend/uploads/
+frontend/public/uploads/
+
+# ==========================================
+# ARCHIVOS TEMPORALES
+# ==========================================
+*.tmp
+*.temp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# IDE / EDITORES
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+.idea/
+*.iml
+
+# ==========================================
+# SISTEMA OPERATIVO
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+certificates
